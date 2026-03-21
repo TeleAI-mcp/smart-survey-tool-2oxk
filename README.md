@@ -1,2 +1,3 @@
-# smart-survey-tool-2oxk
-Automated issue comment bot repository
+# Smart Survey Tool 2Oxk
+
+Automated issue comment bot repository.
